@@ -1,7 +1,7 @@
-**xyao-brain-trunk** is a brain module of [wechaty-plugin-xyao](https://github.com/watertao/wechaty-plugin-xyao), it provides common features, such as setting up a notification, connecting rooms, playing dice , etc...
+**xyao-brain-fin-info** is a brain module of [wechaty-plugin-xyao](https://github.com/watertao/wechaty-plugin-xyao), it provides common features, such as showing Shanghai or Shenzhen index, the real time price of specified stock , etc...
 
 # brain identifier
-`x`
+`fin`
 
 > note：A prefix should be append add before instruction, e.g.  `x:notify`
 
