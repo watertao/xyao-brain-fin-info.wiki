@@ -3,25 +3,21 @@
 # brain identifier
 `fin`
 
-> note：A prefix should be append add before instruction, e.g.  `x:notify`
+> note：A prefix should be appended before instruction, e.g.  `fin:index`
 
 # Supported Instructions
 
-### _notify_
+### _index_
 `room & whisper` `everyone`
 
-设置提醒。
-私聊发送的指令，将会在私聊窗口提醒，而群组内发送的指令在群组内 @ 发送者提醒。
+返回实时的上证或深证指数。
 
 ``` bash
-# 30 分钟后提醒我喝水
-notify -d 30 hey，你该喝水了！
+# 返回上证指数
+index -sh
 
-# 到 10：30 提醒我参加会议
-notify -t 10:30 该去开会了！
-
-# 每周一和周五9：00提醒我登录工时日志
-notify -t 9:00 -w 1,5 该登记工时了
+# 返回深证指数
+index -sz
 ```
 
 
